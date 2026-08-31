@@ -31,6 +31,13 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --radius: 4px;
 
+  /* social marks */
+  --b-scholar:   #3b7ded;
+  --b-instagram: #d62976;
+  --b-linkedin:  #0a66c2;
+  --b-mail:      #d93025;
+  --b-ink:       var(--ink);
+
   /* legacy names some older rules still resolve against */
   --background-color: var(--bg);
   --text-color: var(--ink);
@@ -56,6 +63,12 @@
   --field: 190, 200, 225;
   --field-alpha: 0.20;
   --grid: rgba(255, 255, 255, 0.05);
+
+  --b-scholar:   #78a9ff;
+  --b-instagram: #ff77a9;
+  --b-linkedin:  #55acee;
+  --b-mail:      #ff8a7a;
+  --b-ink:       var(--ink);
 
   --background-color: var(--bg);
   --text-color: var(--ink);
@@ -336,13 +349,24 @@ a:hover { color: var(--accent); }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px; height: 34px;
+  width: 36px; height: 36px;
   padding: 0 !important;
   border-radius: 50%;
-  color: var(--accent) !important;
-  transition: color 0.22s var(--ease), background-color 0.22s var(--ease), transform 0.28s var(--ease);
+  color: var(--brand, var(--accent)) !important;
+  transition: background-color 0.25s var(--ease), transform 0.28s var(--ease), box-shadow 0.25s var(--ease);
   animation: rise 0.55s var(--ease) both;
 }
+
+/* one brand colour per link; everything below derives from --brand.
+   Without :has() support these stay accent-coloured, which is fine. */
+.author__urls a:has(.fa-graduation-cap),
+.author__urls a:has(.ai-google-scholar) { --brand: var(--b-scholar); }
+.author__urls a:has(.fa-instagram)      { --brand: var(--b-instagram); }
+.author__urls a:has(.fa-linkedin)       { --brand: var(--b-linkedin); }
+.author__urls a:has(.fa-envelope-square),
+.author__urls a:has(.fa-envelope)       { --brand: var(--b-mail); }
+.author__urls a:has(.fa-github),
+.author__urls a:has(.fa-x-twitter)      { --brand: var(--b-ink); }
 .author__urls li:nth-child(1) a { animation-delay: 0.30s; }
 .author__urls li:nth-child(2) a { animation-delay: 0.35s; }
 .author__urls li:nth-child(3) a { animation-delay: 0.40s; }
@@ -352,27 +376,19 @@ a:hover { color: var(--accent); }
 .author__urls li:nth-child(7) a { animation-delay: 0.60s; }
 .author__urls a:hover {
   transform: translateY(-3px);
-  background: var(--accent-soft) !important;
+  background: color-mix(in srgb, var(--brand, var(--accent)) 15%, transparent) !important;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--brand, var(--accent)) 28%, transparent);
 }
 .author__urls a .label { display: none; }
-.author__urls i, .author__urls .ai { font-size: 1.12em; margin: 0 !important; }
+.author__urls i, .author__urls .ai { font-size: 1.2em; margin: 0 !important; }
 
+/* the theme paints .social-icons .fab/.fas itself, so out-specify it */
 /* the theme paints .social-icons .fab/.fas itself, so out-specify it */
 .author__urls.social-icons .fas,
 .author__urls.social-icons .fab,
 .author__urls.social-icons .far,
 .author__urls.social-icons .fal,
-.author__urls.social-icons .ai { color: var(--accent); }
-
-/* each mark picks up its own brand colour on hover */
-.author__urls.social-icons a:hover .fa-graduation-cap,
-.author__urls.social-icons a:hover .ai-google-scholar { color: #4285f4; }
-.author__urls.social-icons a:hover .fa-github         { color: var(--ink); }
-.author__urls.social-icons a:hover .fa-instagram      { color: #e4405f; }
-.author__urls.social-icons a:hover .fa-linkedin       { color: #0a66c2; }
-.author__urls.social-icons a:hover .fa-x-twitter      { color: var(--ink); }
-.author__urls.social-icons a:hover .fa-envelope-square,
-.author__urls.social-icons a:hover .fa-envelope       { color: #ea4335; }
+.author__urls.social-icons .ai { color: inherit; }
 
 @media (max-width: 1023px) {
   .sidebar .h-card,
