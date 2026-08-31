@@ -20,11 +20,6 @@ header:
 
   <p class="hero__role" data-typing='["Deep learning &amp; computer vision","Vision-language models","Generative &amp; agentic AI","NLP &amp; representation learning"]'>Deep learning &amp; computer vision</p>
 
-  <p class="hero__blurb">
-    I work on image segmentation, vision-language models and agentic AI &mdash; and on the
-    evolutionary methods that make learned representations smaller and faster.
-  </p>
-
   <div class="hero__links">
     <a class="link-x" href="https://scholar.google.com/citations?user=zXTZqf8AAAAJ&amp;hl=en" target="_blank" rel="noopener"><span>Google Scholar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
     <a class="link-x" href="/assets/Soumen_CV.pdf" target="_blank" rel="noopener"><span>Curriculum Vitae</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
@@ -32,11 +27,6 @@ header:
     <a class="link-x" href="mailto:S.Sinha-6@student.tudelft.nl"><span>Email</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
   </div>
 
-  <div class="hero__facts">
-    <div class="fact"><b>TU Delft</b><span>MSc Data Science &amp; AI</span></div>
-    <div class="fact"><b>Computer Vision Lab</b><span>Research</span></div>
-    <div class="fact"><b>RSM Netherlands</b><span>AI Consultant</span></div>
-  </div>
 </section>
 
 <section class="sec" id="about" data-reveal>
