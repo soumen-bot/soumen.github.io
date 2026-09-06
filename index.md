@@ -18,7 +18,7 @@ header:
 
   <div class="hero__rule"></div>
 
-  <p class="hero__role" data-typing='["Deep learning &amp; computer vision","Vision-language models","Generative &amp; agentic AI","NLP &amp; representation learning"]'>Deep learning &amp; computer vision</p>
+  <p class="hero__role" data-typing='["Deep Learning and Computer Vision","World Models","NLP and LLMs","Agentic AI"]'>Deep Learning and Computer Vision</p>
 
   <div class="hero__links">
     <a class="link-x" href="https://scholar.google.com/citations?user=zXTZqf8AAAAJ&amp;hl=en" target="_blank" rel="noopener"><span>Google Scholar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
@@ -190,12 +190,12 @@ header:
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2025</div>
         <p class="timeline__text">Reviewer at ICONIP 2025.</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2025</div>
         <p class="timeline__text">New blog post on our recent work is out! <a href="https://lnkd.in/gMBYibE4" target="_blank" rel="noopener">Link</a></p>
       </div>
 
@@ -225,22 +225,22 @@ header:
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2024</div>
         <p class="timeline__text">2 papers accepted at 27th <a href="https://icpr2024.org/" target="_blank" rel="noopener">ICPR</a>. (<a href="https://link.springer.com/chapter/10.1007/978-3-031-78169-8_19" target="_blank" rel="noopener">Paper&nbsp;1</a>, <a href="https://link.springer.com/chapter/10.1007/978-3-031-78383-8_18" target="_blank" rel="noopener">Paper&nbsp;2</a>)</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2024</div>
         <p class="timeline__text">Paper accepted at IEEE SMC 2024. (<a href="https://ieeexplore.ieee.org/abstract/document/10831445" target="_blank" rel="noopener">Paper</a>)</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2024</div>
         <p class="timeline__text">3 papers accepted at 48th <a href="https://ieeecompsac.computer.org/2024/" target="_blank" rel="noopener">IEEE COMPSAC</a>. (<a href="https://ieeexplore.ieee.org/abstract/document/10633586" target="_blank" rel="noopener">Paper&nbsp;1</a>, <a href="https://ieeexplore.ieee.org/abstract/document/10633511" target="_blank" rel="noopener">Paper&nbsp;2</a>, <a href="https://ieeexplore.ieee.org/abstract/document/10633455" target="_blank" rel="noopener">Paper&nbsp;3</a>)</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2024</div>
         <p class="timeline__text">Reviewer at EURASIP Journal on Image and Video Processing.</p>
       </div>
 
@@ -250,37 +250,37 @@ header:
       <h3 class="timeline__year">2023</h3>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2023</div>
         <p class="timeline__text">Paper accepted at 26th <a href="https://acisinternational.org/conferences/snpd-2025-summeri/" target="_blank" rel="noopener">SNPD</a>. (<a href="https://ieeexplore.ieee.org/abstract/document/10466300" target="_blank" rel="noopener">Paper</a>)</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2023</div>
         <p class="timeline__text">Paper accepted at <a href="https://attend.ieee.org/ssci-2023/" target="_blank" rel="noopener">IEEE SSCI, Mexico</a>. (<a href="https://ieeexplore.ieee.org/abstract/document/10371818" target="_blank" rel="noopener">Paper</a>)</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2023</div>
         <p class="timeline__text">Paper accepted at <a href="https://www.csai.org/2023.html" target="_blank" rel="noopener">CSAI</a>. (<a href="https://dl.acm.org/doi/abs/10.1145/3638584.3638675" target="_blank" rel="noopener">Paper</a>)</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2023</div>
         <p class="timeline__text">Best presenter award for our work at <a href="https://ietcint.com/Ietcint2023/home" target="_blank" rel="noopener">ICETCI</a>.</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2023</div>
         <p class="timeline__text">Paper accepted at <a href="https://ietcint.com/Ietcint2023/home" target="_blank" rel="noopener">ICETCI</a>. (<a href="https://ieeexplore.ieee.org/abstract/document/10331187" target="_blank" rel="noopener">Paper</a>)</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2023</div>
         <p class="timeline__text">Head of Drone Development Team, Aero Club.</p>
       </div>
 
       <div class="timeline__item">
-        <div class="timeline__date">&mdash;</div>
+        <div class="timeline__date">2023</div>
         <p class="timeline__text">President of the Inquizitive Club, Mahindra University.</p>
       </div>
 
