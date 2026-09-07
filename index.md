@@ -73,24 +73,24 @@ header:
 
   <div class="tiles" data-reveal-stagger>
     <article class="tile">
-      <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 7l10 4M7 17l10-4"/></svg></span>
-      <h3>Machine &amp; Deep Learning</h3>
-      <p>Fundamental ML and deep learning, image segmentation, and active learning for scientific problems.</p>
+      <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.7-6.2 10-6.2S22 12 22 12s-3.7 6.2-10 6.2S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+      <h3>Deep Learning and Computer Vision</h3>
+      <p>Fundamental deep learning, image segmentation, and active learning for scientific problems.</p>
     </article>
     <article class="tile">
-      <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5l1.7 4.8 4.8 1.7-4.8 1.7L10 15.5 8.3 10.7 3.5 9l4.8-1.7z"/><path d="M17.5 14.5l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z"/></svg></span>
-      <h3>Generative AI</h3>
-      <p>Generative modelling and how it transfers to applied research and real-world data.</p>
+      <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14.5 14.5 0 0 1 0 18 14.5 14.5 0 0 1 0-18z"/></svg></span>
+      <h3>World Models</h3>
+      <p>Learned models of environment dynamics, and using them to predict and to plan.</p>
+    </article>
+    <article class="tile">
+      <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8 8 0 0 1-8.5 7.9 9 9 0 0 1-2.6-.4L4 21l1.5-4.2a7.8 7.8 0 0 1-2-5.2A8 8 0 0 1 12 3.7a8 8 0 0 1 8.5 7.9z"/><path d="M8.6 10.2h6.8M8.6 13.4h4.2"/></svg></span>
+      <h3>NLP and LLMs</h3>
+      <p>Language models, embedding representations, and evolutionary binarization of embeddings.</p>
     </article>
     <article class="tile">
       <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><path d="M10 2.5v4M14 2.5v4M10 17.5v4M14 17.5v4M2.5 10h4M2.5 14h4M17.5 10h4M17.5 14h4"/></svg></span>
-      <h3>LLMs &amp; Agentic AI</h3>
-      <p>Large language models and agent systems that plan, use tools, and act autonomously.</p>
-    </article>
-    <article class="tile">
-      <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.7-6.2 10-6.2S22 12 22 12s-3.7 6.2-10 6.2S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
-      <h3>NLP &amp; Vision-Language</h3>
-      <p>Multimodal understanding, embedding representations, and evolutionary binarization of embeddings.</p>
+      <h3>Agentic AI</h3>
+      <p>Agent systems that plan, use tools, and act autonomously.</p>
     </article>
   </div>
 </section>
